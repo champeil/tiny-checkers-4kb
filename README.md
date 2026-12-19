@@ -4,6 +4,8 @@
 
 # Tiny Checkers 4KB
 
+![Tiny Checkers 4KB](docs/intro.png)
+
 A checkers engine in at most 4,096 bytes of Python. `main.py` is the whole
 entry: an LZMA payload and its unpacker, 3,766 bytes. Standard library only,
 no file read, no model calls.
